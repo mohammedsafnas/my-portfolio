@@ -1,0 +1,235 @@
+body {
+    margin: 0;
+    /* style.css */
+@font-face {
+   h1 {
+    font-family: 'Orbitron', sans-serif;
+}
+p {
+    font-family: 'Poppins', sans-serif;
+}
+
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: 'Quilaro', sans-serif;
+}
+
+    background: #0f0f1a;
+    color: white;
+    text-align: center;
+}
+
+/* HERO BACKGROUND IMAGE */
+.hero {
+    position: relative;
+    padding: 100px 20px;
+    background: url('1000307683.jpg.jpeg') center/cover no-repeat;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 0;
+}
+
+.hero h1,
+.hero p,
+.hero .hero-buttons {
+    position: relative;
+    z-index: 1;
+}
+
+.background-glow {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, #0ff2 0%, #000 70%);
+    z-index: -1;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: rgba(0,0,0,0.6);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo-image {
+    height: 70px;
+    width: auto;
+    filter: drop-shadow(0 0 100px cyan) drop-shadow(0 0 100px magenta);
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.section {
+    padding: 80px 20px;
+}
+
+.glass {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+.project-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 20px;
+    width: 260px;
+    transition: 0.4s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px cyan;
+}
+
+.project-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.btn-glow, .btn-outline {
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+.btn-glow {
+    background: cyan;
+    color: black;
+}
+
+.btn-outline {
+    border: 2px solid cyan;
+    color: cyan;
+}
+
+.btn-glow:hover,
+.btn-outline:hover {
+    transform: scale(1.1);
+}
+
+/* CONTACT BUTTONS */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.contact-btn {
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s ease;
+}
+
+.phone {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+}
+
+.email {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+.whatsapp {
+    background: linear-gradient(45deg, #25D366, #128C7E);
+}
+
+.contact-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px white;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp-container {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+}
+
+.whatsapp-btn {
+    background: #25D366;
+    border: none;
+    color: white;
+    font-size: 28px;
+    padding: 15px 18px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.whatsapp-popup {
+    display: none;
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+}
+
+.whatsapp-chat {
+    display: block;
+    margin-top: 10px;
+    padding: 8px;
+    background: #25D366;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+footer {
+    padding: 20px;
+    background: black;
+}
